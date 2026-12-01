@@ -1,0 +1,9 @@
+# Variables de entorno reales
+.env
+
+# Datos físicos de PostgreSQL
+postgres_data/
+
+# Certificados y llaves privadas SSL
+nginx/certs/
+certbot/
